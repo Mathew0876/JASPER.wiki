@@ -20,3 +20,6 @@ To checkout local branch `$ git branch [name]`
 To add files to source control `$ git add [name|*]`  
 To commit changes `$ git commit -am"Insert commit message"`  
 To push changes `git push --set-upstream origin *set-name-of-remote-branch*`  
+
+## # PHP artisan commands https://laravel.com/docs/8.x/artisan  
+To set up the database `php artisan migrate`  
