@@ -22,10 +22,8 @@ To commit changes `$ git commit -am"Insert commit message"`
 To push changes `git push --set-upstream origin *set-name-of-remote-branch*`  
 
 ## # PHP artisan commands https://laravel.com/docs/8.x/artisan  
-To set up the database `php artisan migrate`
+To set up the database `php artisan migrate`  
+Rollback migrations `php artisan migrate:reset`  
+Rollback migrations and run them again `php artisan migrate:refresh`  
+Create model `php artisan make:model <model_name> -fmc`  
 
-Rollback migrations `php artisan migrate:reset`
-
-Rollback migrations and run them again `php artisan migrate:refresh`
-
-Create model `php artisan make:model <model_name> -fmc` 
