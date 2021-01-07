@@ -28,7 +28,7 @@ Rollback migrations and run them again `php artisan migrate:refresh`
 Create model `php artisan make:model <model_name> -fmc`  
 
 ## # npm help  
-To refresh the cache after making changes to the packages run the following:  
+To refresh the cache after making changes to the packages run the following (Vagrant should be halted):   
 `rm -rf node_modules`  
 `rm package-lock.json`  
 `npm cache clear --force`  
