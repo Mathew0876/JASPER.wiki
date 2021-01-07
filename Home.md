@@ -27,3 +27,11 @@ Rollback migrations `php artisan migrate:reset`
 Rollback migrations and run them again `php artisan migrate:refresh`  
 Create model `php artisan make:model <model_name> -fmc`  
 
+## # npm help  
+To refresh the cache after making changes to the packages run the following:  
+`rm -rf node_modules`  
+`rm package-lock.json`  
+`npm cache clear --force`  
+`npm install`  
+Tailwind components https://tailwindcomponents.com/  
+To recompile tailwind and Laravel Mix after making changes to *.blade.php files `npm run dev`  
