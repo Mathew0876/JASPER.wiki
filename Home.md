@@ -33,6 +33,10 @@ To refresh the cache after making changes to the packages run the following (Vag
 `rm package-lock.json`  
 `npm cache clear --force`  
 `npm install`  
+
+To refresh the cache if dependences have not been modified and package-lock.json exists `npm ci`  
+To recompile tailwind and Laravel Mix after making changes to css files `npm run dev` 
+
+## # tailwindcss Help https://tailwindcss.com/
 Tailwind components https://tailwindcomponents.com/  
-To recompile tailwind and Laravel Mix after making changes to css files `npm run dev`  
 Icons copied from https://heroicons.dev/  
