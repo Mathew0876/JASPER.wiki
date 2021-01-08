@@ -34,5 +34,5 @@ To refresh the cache after making changes to the packages run the following (Vag
 `npm cache clear --force`  
 `npm install`  
 Tailwind components https://tailwindcomponents.com/  
-To recompile tailwind and Laravel Mix after making changes to *.blade.php files `npm run dev`  
+To recompile tailwind and Laravel Mix after making changes to css files `npm run dev`  
 Icons copied from https://heroicons.dev/  
