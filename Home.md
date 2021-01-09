@@ -4,7 +4,6 @@
 ## # Laravel Documentation https://laravel.com/docs/8.x
 ## # Vagrant Help https://www.vagrantup.com/docs/cli
 Homestead vagrant box resides in C:\Users\User\Projects_Laravel\Homestead
-
 To view installed boxes `$ vagrant box list`  
 To view state of all active Vagrant environments `$ vagrant global-status`  
 To start a Vagrant environment `$ vagrant up [name|id]`  
@@ -40,3 +39,9 @@ To recompile tailwind and Laravel Mix after making changes to css files `npm run
 ## # tailwindcss Help https://tailwindcss.com/
 Tailwind components https://tailwindcomponents.com/  
 Icons copied from https://heroicons.dev/  
+
+## # PHP Unit Testing
+Test files reside in _tests/Feature_ and _tests/Unit_. It is recommended to use a separate database of the same type for the automated tests then the one used for development. The connection properties are found in _phpunit.xml_.   
+The test suit can be executed using `php artisan test`  
+You can specify specific functions to run using `php artisan test --filter {name of function}`  
+Note the conventions used where the test file name ends in Test and the function name being with test_  
