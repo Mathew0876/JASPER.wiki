@@ -26,6 +26,14 @@ Rollback migrations `php artisan migrate:reset`
 Rollback migrations and run them again `php artisan migrate:refresh`  
 Create model `php artisan make:model <model_name> -fmc`  
 
+If there are errors related to things not existing try:  
+`composer dump-autoload`  
+`php artisan route:cache`  
+`php artisan view:clear`  
+`php artisan config:cache`  
+`php artisan optimize`  
+To refresh the caches  
+
 ## # npm help  
 To refresh the cache after making changes to the packages run the following (Vagrant should be halted):   
 `rm -rf node_modules`  
