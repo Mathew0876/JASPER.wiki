@@ -51,6 +51,7 @@ Icons copied from https://heroicons.dev/
 ## # PHP Unit Testing
 Test files reside in _tests/Feature_ and _tests/Unit_. It is recommended to use a separate database of the same type for the automated tests then the one used for development. The connection properties are found in _phpunit.xml_.   
 The test suit can be executed using `php artisan test`  
+If unit tests are failing for no reason/database connection, clear the cache `php artisan config:clear`  
 You can specify specific functions to run using `php artisan test --filter {name of function}`  
 Test classes are created using `php artisan make:test {class name}`  
 Note the conventions used where the test file name ends in Test and the function name being with test_  
