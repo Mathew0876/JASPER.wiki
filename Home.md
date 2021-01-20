@@ -26,6 +26,9 @@ Rollback migrations `php artisan migrate:reset`
 Rollback migrations and run them again `php artisan migrate:refresh`  
 Create model `php artisan make:model <model_name> -fmc`  
 
+To generate random data `RequirementModel::factory()->create()`  
+To create many records `RequirementModel::factory()->count(20)->create()`  
+
 If there are errors related to things not existing try:  
 `composer dump-autoload`  
 `php artisan route:cache`  
