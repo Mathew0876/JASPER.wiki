@@ -26,6 +26,7 @@ Rollback migrations `php artisan migrate:reset`
 Rollback migrations and run them again `php artisan migrate:refresh`  
 Create model `php artisan make:model <model_name> -fmc`  
 
+### PHP artisan tinker   
 To generate random data `RequirementModel::factory()->create()`  
 To create many records `RequirementModel::factory()->count(20)->create()`  
 
