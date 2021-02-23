@@ -60,3 +60,10 @@ If unit tests are failing for no reason/database connection, clear the cache `ph
 You can specify specific functions to run using `php artisan test --filter {name of function}`  
 Test classes are created using `php artisan make:test {class name}`  
 Note the conventions used where the test file name ends in Test and the function name being with test_  
+
+## # Importing the Requirements Mapping File  
+The team developed the mapping from threats to requirements using keywords defined in an Google Spreadsheet  
+To use this, first export the Excel file as a CSV  
+Then import it into the database instance used following the guide below.  
+https://stackoverflow.com/questions/3635166/how-do-i-import-csv-file-into-a-mysql-table (note HelidiSQL is real nice)  
+Insure the fields are terminate by `,` , enclosed and escaped by `"` , and terminated by `\r\n`  
