@@ -27,7 +27,6 @@ Rollback migrations and run them again `php artisan migrate:refresh`
 Create model `php artisan make:model <model_name> -fmc`  
 Create component `php artisan make:component <component_name>`  
 Create seeder `php artisan make:seeder <seeder_name>`  
-Seed database with RequirementsMap.csv `php artisan db:seed`  
 
 ### PHP artisan tinker   
 To generate random data `RequirementModel::factory()->create()`  
@@ -69,3 +68,4 @@ To use this, first export the Excel file as a CSV
 Then import it into the database instance used following the guide below.  
 https://stackoverflow.com/questions/3635166/how-do-i-import-csv-file-into-a-mysql-table (note HelidiSQL is real nice)  
 Insure the fields are terminate by `,` , enclosed and escaped by `"` , and terminated by `\r\n`  
+An alternate approach is to use database seeder by running `composer install` and then Seed database with RequirementsMap.csv `php artisan db:seed`  
